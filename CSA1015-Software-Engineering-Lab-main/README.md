@@ -4,7 +4,7 @@
 
 # 💻 CSA1015 — Software Engineering Laboratory
 
-**A. Jason Gabriel | B.Tech Information Technology | SIMATS Engineering**
+**Shaik Tousifa Takreem | B.Tech AIML | SIMATS Engineering**
 
 ![Course](https://img.shields.io/badge/Course-CSA1015-6C63FF?style=for-the-badge)
 ![Department](https://img.shields.io/badge/Department-Information%20Technology-00B4D8?style=for-the-badge)
@@ -103,8 +103,8 @@ Open the relevant experiment from the index above. Use RAPTOR for `.rap` files, 
 
 | Academic information | Details |
 | :--- | :--- |
-| Student | A. Jason Gabriel |
-| Programme | B.Tech Information Technology |
+| Student | Shaik Tousifa Takreem |
+| Programme | B.Tech ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING |
 | Institution | SIMATS Engineering |
 | Course | CSA1015 — Software Engineering |
 
